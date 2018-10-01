@@ -2,6 +2,8 @@ Welcome to PRISM updates.
 
 The current version of the code is Version 1.0.2.  Here is the code history:
 
+Date            Version                 Comment
+                :                       :
 3/1/2017	Version 1.0.0		initial public release of code and USGS Open File Report
 
 3/30/2017	Version 1.0.1		minor update to cosmos headers
